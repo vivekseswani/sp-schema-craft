@@ -29,6 +29,10 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
+## Architecture
+
+SchemaCraft is a client-only TanStack Start application: schema configuration, validation, and JSON-LD serialization live in pure TypeScript modules under `src/lib`, while React components only manage form interactions. This keeps every generated document testable without a browser or backend.
+
 ## Linting
 
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
